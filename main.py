@@ -2,9 +2,9 @@
 import os
 
 LINE = (
-    "I didn't vanish in the rain; I saw you share me with your ex under "
-    "one canopy and decided even I have boundaries, so I moved in with "
-    "the bus stop."
+    "I didn't vanish in the rain; I watched you share me with your ex "
+    "under one canopy, decided even umbrellas have boundaries, and "
+    "moved in with the bus stop."
 )
 
 
